@@ -1,0 +1,13 @@
+{
+  "name": "quick-photo-upload",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'no build step'",
+    "serve": "netlify dev"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^10.0.0"
+  }
+}
